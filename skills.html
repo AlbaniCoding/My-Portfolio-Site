@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyFancyFolio.com</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <div class="top-bar">
+    <h1 style="color: white;">MyFancyFolio.com</h1>
+      <div style="margin-left: 10px;">
+      <button onclick="location.href='about.html'">About</button>
+      <button onclick="location.href='skills.html'">Skills</button>
+      <button onclick="location.href='services.html'">Services</button>
+      <button onclick="location.href='portfolio.html'">Portfolio</button>
+      <button onclick="location.href='index.php'">Comment</button>
+      </div>
+    <div style="text-align: center; width: 320px;">
+     <h1 id="currentUser" style="color:white; margin-left: 10px;">User: None</h1>
+    </div>
+    <div style="position:absolute; right:10px;">
+      <button onclick="localStorage.removeItem('user'); location.reload();">Log Out</button>
+    </div>
+  </div>
+  <div class="background-box">
+    <div style="display:flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column;">
+        <a style="font-size: 100px;">My Skills</a>
+        <div class="top-bar" style="width:715px;">
+      <button style="display: flex; flex-direction: column;">
+        <a>C</a>
+        <img src="C_Logo.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>C++</a>
+        <img src="C++.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Python</a>
+        <img src="Python.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Java</a>
+        <img src="JAVA.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>HTML</a>
+        <img src="HTML.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>CSS</a>
+        <img src="CSS.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>JS</a>
+        <img src="JavaScript-logo.png" class="logos">
+      </button>
+    </div>
+    <div class="creation"><button onclick="location.href='homepage.html'">Return</button></div>
+    </div>
+  </div>
+  <script src="loadUser.js"></script>
+</body>

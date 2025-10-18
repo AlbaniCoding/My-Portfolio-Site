@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyFancyFolio.com</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <div class="top-bar">
+    <h1 style="color: white;">MyFancyFolio.com</h1>
+      <div style="margin-left: 10px;">
+      <button onclick="location.href='about.html'">About</button>
+      <button onclick="location.href='skills.html'">Skills</button>
+      <button onclick="location.href='services.html'">Services</button>
+      <button onclick="location.href='portfolio.html'">Portfolio</button>
+      <button onclick="location.href='index.php'">Comment</button>
+      </div>
+    <div style="text-align: center; width: 320px;">
+     <h1 id="currentUser" style="color:white; margin-left: 10px;">User: None</h1>
+    </div>
+    <div style="position:absolute; right:10px;">
+      <button onclick="localStorage.removeItem('user'); location.reload();">Log Out</button>
+    </div>
+  </div>
+  <div class="background-box">
+    <a style="font-size: 80px; padding: 20px;">What is MyFancyFolio.com</a>    
+    <div style="background-color: black; opacity: 70%;">
+        <a style="font-size: 40px;">MyFancyFolio.com is a website created by Albani Kalam Haq as a way</a> 
+        <a style="font-size: 40px;">to show his portfolio, demonstrate his skill in web design as well as a</a>
+        <a style="font-size: 40px;">place for him to show his work and contacts</a>
+    </div>    
+    <div class="creation" style="position:absolute; bottom: 200px; left: 37% ">
+        <button style="width: 320px;" onclick="location.href='homepage.html'">Go Back To Homepage</button>
+    </div>
+  </div>
+  <script src="loadUser.js"></script>
+</body>

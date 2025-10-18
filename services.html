@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyFancyFolio.com</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="top-bar">
+    <h1 style="color: white;">MyFancyFolio.com</h1>
+      <div style="margin-left: 10px;">
+      <button onclick="location.href='about.html'">About</button>
+      <button onclick="location.href='skills.html'">Skills</button>
+      <button onclick="location.href='services.html'">Services</button>
+      <button onclick="location.href='portfolio.html'">Portfolio</button>
+      <button onclick="location.href='index.php'">Comment</button>
+      </div>
+    <div style="text-align: center; width: 320px;">
+     <h1 id="currentUser" style="color:white; margin-left: 10px;">User: None</h1>
+    </div>
+    <div style="position:absolute; right:10px;">
+      <button onclick="localStorage.removeItem('user'); location.reload();">Log Out</button>
+    </div>
+  </div>
+  </div>
+  <div class="background-box">
+    <div class="creation" style="display:flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column;">
+        <h2 style="color: white; margin-top: 20px;">Services</h2>
+          <div style="color: white; max-width: 600px; text-align: center; margin-top: 10px;">
+            <a>As of today, i haven't finished my formal education, however i'm pretty confident as a C/C++ developer. However the career paths that i have been considering lately are: AI specialist, Data scientist, Cybersecutity, and Developer.</a>
+        <button onclick="location.href='homepage.html'">Return</button>
+    </div>
+  </div>
+  <script src="loadUser.js"></script>
+</body>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyFancyFolio.com</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <div class="top-bar">
+    <h1 style="color: white;">MyFancyFolio.com</h1>
+      <div style="margin-left: 10px;">
+      <button onclick="location.href='about.html'">About</button>
+      <button onclick="location.href='skills.html'">Skills</button>
+      <button onclick="location.href='services.html'">Services</button>
+      <button onclick="location.href='portfolio.html'">Portfolio</button>
+      <button onclick="location.href='index.php'">Comment</button>
+      </div>
+    <div style="text-align: center; width: 320px;">
+     <h1 id="currentUser" style="color:white; margin-left: 10px;">User: None</h1>
+    </div>
+    <div style="position:absolute; right:10px;">
+      <button onclick="localStorage.removeItem('user'); location.reload();">Log Out</button>
+    </div>
+  </div>
+  <div class="background-box">
+    <div class="inner">
+    <img src="cropped_image.png">
+    <a style="font-size: 30px; position: absolute; top:10; margin-left: 10px; width: 200%;">Hello my name is Albani Kalam Haq</a>
+    <a style="position: absolute; top: 60px; left: 230px; width:400px">i'm currently a student in BINUS university majoring in computer science aspiring to work as a developer one day. As of today i'm in my second semester Here's a list of programming languages i have learned along the way: C/C++, Java, Python, HTML/CSS and Javascript. Currently, you are looking at my website, I'm still a beginner at web design in general. this is one of my practice site. You can choose to submit your email to create an account to comment and receive updates from me. I live in Cimahi, Cihanjuang street.</a>
+    </div>
+    <!-- SOCIALS -->
+    <div style="background-color:black; width: 90px; opacity: 70%;">
+      <a>My Contact</a>
+    </div>
+    <div class="top-bar" style="width: 715px;">
+      <button onclick="window.location.href='https://www.instagram.com/bonisuboni18?igsh=cnB0ODVxeDR3c3Ny'" style="display: flex; flex-direction: column;">
+        <a>Insta</a>
+        <img src="Instagram_icon.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Meta</a>
+        <img src="meta.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>X</a>
+        <img src="X.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Gmail</a>
+        <img src="Gmail.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Outlook</a>
+        <img src="outlook.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>WA</a>
+        <img src="WhatsApp.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Tele</a>
+        <img src="Telegram_logo.svg" class="logos">
+      </button>
+    </div>
+    <!-- programming languages -->
+     <a style="opacity: 0;">SKIP</a>
+    <div style="background-color: black; width: 180px; opacity: 70%;">
+      <a>Programming Languages</a>
+    </div>
+    <div class="top-bar" style="width:715px;">
+      <button style="display: flex; flex-direction: column;">
+        <a>C</a>
+        <img src="C_Logo.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>C++</a>
+        <img src="C++.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Python</a>
+        <img src="Python.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>Java</a>
+        <img src="JAVA.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>HTML</a>
+        <img src="HTML.png" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>CSS</a>
+        <img src="CSS.svg" class="logos">
+      </button>
+      <button style="display: flex; flex-direction: column;">
+        <a>JS</a>
+        <img src="JavaScript-logo.png" class="logos">
+      </button>
+    </div>
+    <div class="form-container" style="position: absolute; top:30px; right: 35px;">
+    <h2>Register</h2>
+    <form id="registerForm" class="creation">
+      <input type="text" id="username" placeholder="Username" required />
+      <p id="UsernameError">Username can only contain letters and numbers and underscore</p>
+      <input type="email" id="email" placeholder="Email" required />
+      <p id="EmailError">Must be a valid email address, we will send you a confirmation</p>
+      <input type="password" id="password" placeholder="Password" required />
+      <p id="PasswordError">Password include one uppercase, lowercase, number and symbol</p>
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+      <p id="WrongPassword">Reenter your password</p>
+      <button type='submit'>Create Account</button>
+    </form>
+    </div>
+    <script src="Javascript.js"></script>
+  </div>
+</body>
+</html>
